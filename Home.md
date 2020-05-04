@@ -1,6 +1,5 @@
 # Getting Started With ShrimpGIS
-ShrimpGIS is a basic plugin that help architect and urbanist to export easily GH surfaces, points and meshes and import polygons, points and curves.
-
+ShrimpGIS is a basic plugin that can help architects, urbanists, researcher to export easily GH surfaces, points and meshes and import GIS polygons, points and polylines.
 ## Requirements
 * You must be using Rhino 6.
 * You must be on a Windows operating system.
